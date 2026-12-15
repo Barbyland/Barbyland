@@ -1,3 +1,4 @@
+                                                                                                                                    [🇦🇷 Español](README.md) | [🇬🇧 English](README.en.md)
 # ¡Hola! Soy Barby 👋
 
 [![Portfolio](https://img.shields.io/badge/Portfolio-Barbara%20Bernhard-7C3AED?style=flat&logo=netlify&logoColor=white)](https://barbara-bernhard.netlify.app/)
@@ -6,7 +7,7 @@
 [![Instagram](https://img.shields.io/badge/Instagram-barbydigital.dev-E4405F?style=flat&logo=instagram&logoColor=white)](https://www.instagram.com/barbydigital.dev)
 
 
-🧪 **Functional QA Analyst | Test Automation**  
+🔎 **Functional Analysis | QA & Test Automation**  
 🌎 **TravelTech | Licenciada en Turismo**  
 💻 **Técnica Superior en Programación**  
 🎨 **Desarrollo web freelance en Barby Digital**
