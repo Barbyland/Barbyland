@@ -120,7 +120,7 @@ Proyecto independiente, finalista de Vos Lo Hacés 2026 (GCBA). Busca detectar i
 
 ### All.ia — Accesibilidad digital e IA
 
-Prototipo finalista del Lovable Buildathon 2026, orientado a incorporar accesibilidad desde el origen de una solución web mediante diagnóstico, propuestas de mejora y visualización comparativa. Proyecto de prototipado; no constituye una certificación de accesibilidad.
+Prototipo que desarrollé y presenté durante el Lovable Buildathon 2026, un evento de tipo hackathon. Está orientado a incorporar accesibilidad desde el origen de una solución web mediante inteligencia artificial, diagnóstico, propuestas de mejora y visualización comparativa. Proyecto de prototipado; no constituye una certificación de accesibilidad.
 
 ### Mi Diario de Carreras — Desarrollo web
 
