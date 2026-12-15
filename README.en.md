@@ -121,7 +121,7 @@ Independent project and finalist in Vos Lo Hacés 2026 (Buenos Aires City Govern
 
 ### All.ia — Digital accessibility and AI
 
-Finalist prototype at the Lovable Buildathon 2026, aimed at incorporating accessibility from the start of web development through assessment, improvement suggestions and comparative previews. A prototyping project, not an accessibility certification.
+Prototype I developed and presented during the Lovable Buildathon 2026, a hackathon-style event. It aims to incorporate accessibility from the start of web development through AI-assisted assessment, improvement suggestions and comparative previews. A prototyping project, not an accessibility certification.
 
 ### Mi Diario de Carreras — Web development
 
