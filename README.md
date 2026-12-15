@@ -1,5 +1,9 @@
-                                                                                                                                    [🇦🇷 Español](README.md) | [🇬🇧 English](README.en.md)
-# ¡Hola! Soy Barby 👋
+<p align="right">
+  <a href="README.md">🇦🇷 Español</a> |
+  <a href="README.en.md">🇬🇧 English</a>
+</p>
+
+# ¡Hola! Soy Barby 👋   
 
 [![Portfolio](https://img.shields.io/badge/Portfolio-Barbara%20Bernhard-7C3AED?style=flat&logo=netlify&logoColor=white)](https://barbara-bernhard.netlify.app/)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Bárbara%20Bernhard-0A66C2?style=flat&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/barbara-bernhard/)
