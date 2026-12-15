@@ -20,36 +20,94 @@
 
 ## 🚀 About me
 
-I hold a degree in Tourism and a higher technical degree in Programming, with over 15 years of experience in tourism, B2B operations, booking systems and coordination with international suppliers.
+I hold a bachelor's degree in Tourism and a higher technical degree in Programming, with over 15 years of experience in B2B travel operations, booking systems, digital platforms and coordination with international suppliers.
 
-I combine business experience with training and hands-on practice in functional analysis, QA, test automation and web development. In my operations role, I identify needs, document issues, propose improvements, verify fixes and train users.
+I combine my knowledge of the travel industry with training and hands-on experience in functional QA, test automation and web development.
 
-I am interested in connecting business processes with reliable, accessible and user-friendly digital solutions.
+In my operations role, I also gather needs, analyze business rules, document issues, propose functional improvements, verify fixes and train users.
+
+I developed a UI and API test automation framework using Python, Selenium, Pytest and GitHub Actions. I also contributed to FARO, a collaborative accessibility project for Moodle, carrying out functional testing, API validation and frontend development tasks.
+
+I am currently developing Vialid, a TravelTech project designed to identify discrepancies in travel documentation before it reaches passengers. Its initial stage is a navigable prototype using fictional data.
+
+I am interested in opportunities in QA, test automation, functional analysis, software implementation and TravelTech, where I can contribute both technical skills and business experience.
+
+---
 
 ## 🚀 Featured projects
 
 ### FARO — Accessibility, QA and interactive landing page
 
-An accessibility MVP for Moodle developed by Innova Lab Team 13. It includes predefined profiles, assisted reading, visual customization and accessible navigation.
+FARO is an accessibility tool for Moodle developed by Innova Lab Team 13. It includes predefined profiles, assisted reading, visual customization and accessible navigation options.
 
-**My contribution:**
-- Reviewed functional requirements and Figma prototypes.
-- Designed and executed functional, responsive and accessibility test cases.
-- Validated endpoints with Postman, documented evidence, tracked issues and retested fixes.
-- Tested keyboard navigation, focus, ARIA states, assisted reading, volume, speed and preference resets.
-- Designed and developed the responsive landing page and interactive demo using HTML, CSS and JavaScript; improved contrast, typography and navigation.
-- Collaborated with UX/UI, Front-End, Back-End and Data teams using Git, pull requests, GitHub Projects and Netlify Deploy Previews.
+#### My contribution
+
+**QA and accessibility**
+
+- Analyzed and reviewed functional requirements.
+- Conducted visual and structural reviews of Figma prototypes.
+- Designed, documented and executed test cases.
+- Collected evidence, retested fixes and tracked issues.
+- Validated endpoints using Postman.
+- Performed functional, responsive and accessibility testing.
+- Validated keyboard navigation, focus and ARIA states.
+- Tested assisted reading, volume, speed and preference resets.
+
+**Landing page and interactive demo**
+
+- Designed and developed FARO's responsive landing page using HTML, CSS and JavaScript.
+- Integrated a functional widget demonstration into the landing page.
+- Implemented improvements to keyboard navigation, contrast, typography and accessible states.
+- Performed functional and responsive testing before publication.
+- Managed deployment and landing page versions using GitHub and Netlify.
+
+**Collaboration**
+
+- Worked with UX/UI, Front-End, Back-End and Data teams.
+- Used branches, commits, pull requests and Deploy Previews.
+- Tracked tasks, blockers and dependencies in GitHub Projects.
 - Contributed to the presentation, audiovisual materials and Demo Day.
 
-🔗 [FARO landing page and demo](https://home-faroinnovalab.netlify.app/) · [Innova Lab](https://buenosaires.gob.ar/gcaba_historico/innova-lab)
+#### Technologies and tools
+
+- HTML, CSS and JavaScript
+- Postman
+- Git and GitHub
+- GitHub Projects
+- Netlify
+- Figma
+- Moodle
+
+#### Demo
+
+🔗 [FARO landing page and interactive demo](https://home-faroinnovalab.netlify.app/)
+
+#### About Innova Lab
+
+Developed at Innova Lab, a technology project laboratory of the Agency of Skills for the Future of the Buenos Aires City Government. 🔗 [Innova Lab institutional page](https://buenosaires.gob.ar/gcaba_historico/innova-lab)
+
+---
 
 ### Test Automation Framework — UI and API
 
-Final training project in test automation: Selenium WebDriver, Requests, Pytest, Page Object Model, parametrization, JSON test data, logging, failure screenshots, HTML reports and CI with GitHub Actions.
+Framework developed as the final project of my test automation training.
 
-Automated scenarios for login, catalog, cart, checkout and REST API. Last documented local run: **11 passing tests (7 UI and 4 API)**.
+Includes:
 
-🔗 [Repository](https://github.com/Barbyland/proyecto-final-automation-testing-barbara-bernhard)
+- UI tests with Selenium WebDriver.
+- API tests with Requests.
+- Test execution and parametrization with Pytest.
+- Page Object Model.
+- External JSON test data.
+- Logging and automatic screenshots on failure.
+- HTML reports.
+- Continuous integration with GitHub Actions.
+- Automated login, catalog, cart, checkout and REST API scenarios.
+- Last documented local run: 11 passing tests (7 UI and 4 API).
+
+🔗 [Test Automation repository](https://github.com/Barbyland/proyecto-final-automation-testing-barbara-bernhard)
+
+---
 
 ### QA Portfolio — Manual testing
 
@@ -75,9 +133,20 @@ Training log application built with HTML, CSS, JavaScript and CRUD operations. T
 
 ## 💻 Barby Digital
 
-Freelance web design and development for entrepreneurs, professionals and small brands: needs gathering, feature definition, responsive landing pages and websites, integration of forms, WhatsApp and social media, functional testing, accessibility, technical SEO and deployment with GitHub and Netlify.
+Freelance web design and development for entrepreneurs, professionals and small brands.
 
-🔗 [Barby Digital](https://barbydigital.com.ar/) · [Tienda Mágica](https://github.com/Barbyland/tienda-magica-web) · [Instagram](https://www.instagram.com/barbydigital.dev)
+- Gathering client needs and defining website features.
+- Responsive landing pages and websites.
+- HTML, CSS and JavaScript.
+- Integration of forms, WhatsApp and social media.
+- Accessibility and functional testing.
+- Deployment with GitHub and Netlify.
+- Visual content design and digital presence.
+- Performance and technical SEO reviews.
+
+🔗 [Barby Digital portfolio](https://barbydigital.com.ar/) · [Tienda Mágica project](https://github.com/Barbyland/tienda-magica-web) · [Instagram](https://www.instagram.com/barbydigital.dev)
+
+---
 
 ## 🔎 Functional analysis and TravelTech
 
@@ -90,31 +159,101 @@ In my professional tourism role, I manage end-to-end B2B sales and operations: a
 - Train travel agencies and internal users; prepare user manuals and operational guides.
 - Rail booking systems: Deutsche Bahn, Renfe, Trenitalia, B-Rail, ACP and RailClick.
 
+---
+
+## 🌎 TravelTech
+
+In addition to my technical training, I have over 15 years of professional experience in tourism, booking systems and international operations.
+
+I work with platforms and processes involving:
+
+- International B2B bookings.
+- Rail travel in Europe, Japan and Canada.
+- Validation of availability, rates and commercial conditions.
+- Ticketing rules.
+- Changes, cancellations and refunds.
+- Operational issue tracking.
+- Coordination with international suppliers.
+- Product loading and functional review through back-office systems.
+- Validation of content and booking workflows on web platforms.
+- Systems such as Renfe, Deutsche Bahn, Trenitalia, B-Rail, ACP and RailClick.
+
+This experience helps me understand travel business logic, identify inconsistencies and contribute a functional perspective to testing, implementation and support of digital products in the industry.
+
+---
+
 ## 🧪 QA & Testing
 
-Training and hands-on practice in requirements analysis and acceptance criteria, test plans and matrices, test cases, functional, exploratory, regression, responsive and accessibility testing, API validation, evidence collection, defect reporting, retesting and UI/API automation.
+I am developing my career in digital product quality assurance, particularly functional workflows involving booking platforms, operations, accessibility and transactional systems.
+
+My training and hands-on practice include:
+
+- Requirements analysis and acceptance criteria.
+- Test case design, documentation and execution.
+- Test matrices and test plans.
+- Functional, exploratory, regression, responsive and accessibility testing.
+- Business workflow validation.
+- Evidence collection, defect reporting, retesting and issue tracking.
+- API testing with Postman and Requests.
+- UI test automation with Selenium WebDriver.
+- Test execution and parametrization with Pytest.
+- Page Object Model implementation.
+- External test data management.
+- Reports, logs and automatic screenshots on failure.
+- Continuous integration using GitHub Actions.
+
+I applied these skills in projects such as FARO and my UI and API test automation framework.
+
+---
 
 ## 🧠 Technologies and tools
 
-| Area | Tools and knowledge |
-|---|---|
-| QA and automation | Python, Pytest, Selenium WebDriver, Postman, Requests, REST API, Page Object Model |
-| Test and project management | Jira and Zephyr (training and practice), GitHub Issues, GitHub Projects, Trello, Figma |
-| Data | Excel, SQL, SQLite, MySQL, Power BI (training) |
-| Web development | HTML, CSS, JavaScript; knowledge of React, Node.js and Express |
-| Version control and deployment | Git, GitHub, GitHub Actions, Netlify, VS Code |
-| Content management and design | WordPress (content management), Canva |
-| AI-assisted projects | Lovable, Codex, ChatGPT |
+**QA:** Python, Pytest, Selenium WebDriver, Postman, Requests, API Testing, Page Object Model and GitHub Actions.
+
+**Front-End:** HTML, CSS and JavaScript; knowledge of React.
+
+**Data and backend knowledge:** SQL, SQLite, MySQL, Node.js and Express.
+
+**Data analysis:** Excel and Power BI (training).
+
+**Tools:** Git, GitHub, GitHub Projects, Jira and Zephyr (training and practice), GitHub Issues, VS Code, Figma, Netlify, Trello and Canva.
+
+**Content management:** WordPress.
+
+**AI-assisted projects:** Lovable, Codex and ChatGPT.
+
+---
+
+## 🎓 Academic and technical education
+
+- Bachelor's Degree in Tourism — Universidad de Morón.
+- Higher Technical Degree in Programming — Teclab.
+- QA Testing with Python and SQL — Agency of Skills for the Future, Buenos Aires City Government.
+- Test Automation — Agency of Skills for the Future, Buenos Aires City Government.
+- Front-End Web Development and JavaScript — Coderhouse.
+
+---
 
 ## 🌎 Languages
 
-Spanish (native) · German (advanced) · Portuguese (intermediate) · English (intermediate).
+- Spanish: native.
+- German: advanced.
+- Portuguese: intermediate.
+- English: intermediate.
+
+---
 
 ## 📌 Current focus
 
-- Deepen my skills in functional analysis, requirements documentation and process improvement.
-- Strengthen my skills in manual QA, UI/API automation and accessibility.
-- Develop and document TravelTech solutions and web projects.
+- Consolidate my profile in functional analysis and QA.
+- Deepen my skills in requirements documentation and process improvement.
+- Advance my UI and API test automation skills.
+- Strengthen my knowledge of Python, Selenium, Pytest and Postman.
+- Improve my technical portfolio and GitHub project documentation.
+- Apply my travel industry experience to TravelTech solutions.
+- Develop web and digital projects through Barby Digital.
+
+---
 
 ## 📬 Contact
 
